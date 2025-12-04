@@ -1,0 +1,16 @@
+{% comment %} {% extends "base.html" %} {% endcomment %}
+{% block content %}
+    <h1 class="text-red-700 bg-neutral-200">Am home page</h1>
+    {%if all_question %}
+    <ul>
+        {% for q in all_question %}
+        <li>
+            <a href="{% url 'polls:detail' q.id %}">{{q.question_text}}</a><br> 
+            <!-- polls reference app_name variable declared in my urls.py and : detail reference my path name=detail -->
+        </li>
+        {% endfor %}
+    </ul>
+    {%else%}
+    <p>No polls yet</p>
+    {%endif%}
+{%endblock%}

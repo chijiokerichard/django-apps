@@ -1,0 +1,73 @@
+.topnav{
+    height:60px;
+    background-color:#F4F6FA;
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+    width:calc(100vw - 310px);
+    padding:1rem 2rem;
+}
+
+ .main-content {
+    margin-left: 310px; /* same as sidebar width */
+    width: calc(100% - 310px);
+  }
+
+  .logo{
+    background-color:#141C25;
+  }
+.profile-link{
+    gap:10px;
+    justify-content:center;
+    align-items:center;
+    
+}
+  .profile-link div{
+    margin-top:15px;
+  }
+  .profile-link{
+    text-decoration:none;
+}
+.profile-link div .fp{
+    line-height:5px;
+    color:black;
+    font-weight:400;
+    font-family:'Bricolage_Grotesque';
+
+  }
+  .profile-link div .sp{
+    line-height:5px;
+    color:gray;
+    font-weight:400;
+    font-size:16px;
+    font-family:'Bricolage_Grotesque';
+  }
+  /* Fixed sidebar */
+  .sidebar {
+    position: fixed;
+    font-family: 'Montagu Slab';
+    top: 0;
+    left: 0;
+    width: 310px; /* set your sidebar width */
+    height: 100vh;
+    background-color: #19232f; /* dark gray */
+    color: white;
+  }
+
+  .navlinks{
+    display: flex;
+    height: 100%;
+    flex-direction: column;
+    justify-content: flex-start;
+    gap: 1rem;
+    margin-top: 1rem;
+    margin-left: 1rem;
+  }
+
+  .navlinks div {
+    padding: 1rem 2rem;
+    background: #000;
+  }
+  .navlinks div a{
+    color: #ABB3BD;
+  }

@@ -1,0 +1,23 @@
+.login-container{
+    height: 100vh;
+}
+
+.form-wrapper{
+    padding: 1.5rem 1rem;
+    background: rgba(233, 229, 227, 0.185);
+
+}
+.hidden{
+    display: none;
+}
+@media (min-width:670px){
+    .form-wrapper{
+    padding: 1.5rem 2rem;
+    width: 430px;
+    }
+    .hidden{
+        display: flex;
+    }
+}
+
+    

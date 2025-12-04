@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <main>
+        <h1>
+            List of Blog Post
+        </h1>
+        {% if post %}
+            {% for single_post in post %}
+                <ul>
+                    <li>
+                        <a href="{% url "detail" slug=single_post.slug %}">{{single_post.title}}</a>
+                        <br>
+                        {{single_post}}
+                        {{single_post.author.name}}
+                    </li>
+                </ul>
+                {% endfor %}
+            {% else %}
+            <p>No blog found</p>
+        {% endif %}
+    </main>
+</body>
+</html>
